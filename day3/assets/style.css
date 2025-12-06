@@ -1,0 +1,4 @@
+@import 'https://cdn.jsdelivr.net/gh/lazywasabi/thai-web-fonts@7/fonts/IBMPlexSansThai/IBMPlexSansThai.css';
+* {
+    font-family: 'IBM Plex Sans Thai', sans-serif;
+}
